@@ -1,6 +1,10 @@
 pipeline {
     agent any
 
+     tools {
+        nodejs 'NodeJS-22'
+    }
+
     environment {
         VERCEL_TOKEN = credentials('vercel_token')
     }
